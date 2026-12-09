@@ -11,7 +11,7 @@
  *
  * A check that fails lists exactly what it found, so the reviewer can remove it with one click.
  */
-import { findPatterns } from "./patterns";
+import { findPatterns, oldYearHits } from "./patterns";
 import { getRules } from "./rules";
 import { findAll, nameTokens } from "./spans";
 import type { CheckResult, Doc, Span, Suggestion } from "./types";
@@ -110,12 +110,17 @@ export function runChecks(outputs: Output[], spans: Span[], suggestions: Suggest
   });
 
   // Ages of 90 and over.
-  const ageHits = outputs.flatMap((o) => findPatterns(o.text).filter((h) => h.category === "age_over_89" && outside(o, h.start, h.end)).map((h) => ({ doc: o.doc.id, text: h.text })));
+  const over89 = spans.some((s) => s.category === "age_over_89");
+  const ageHits = outputs.flatMap((o) =>
+    [...findPatterns(o.text).filter((h) => h.category === "age_over_89"), ...(over89 ? oldYearHits(o.text) : [])]
+      .filter((h) => outside(o, h.start, h.end) && !keptText(o.doc.id, h.start, h.end))
+      .map((h) => ({ doc: o.doc.id, text: h.text })),
+  );
   checks.push({
     id: "ages",
     label: "No age over 89",
     pass: ageHits.length === 0,
-    detail: ageHits.length ? `${ageHits.length} left.` : "Ages of 90 and over are written as 90+.",
+    detail: ageHits.length ? `${ageHits.length} left.` : over89 ? "Ages of 90 and over are written as 90+, and no year that could show that age is left." : "Ages of 90 and over are written as 90+.",
     items: ageHits,
   });
 

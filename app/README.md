@@ -36,7 +36,7 @@ Change both passwords before anyone else can reach the app.
 |---|---|
 | `lib/patterns.ts` | Step 2: plain-code patterns (contact details, SSN, IP, dates, ZIP, ages 90+, labelled IDs, letterhead facility names) that miss clinical numbers |
 | `lib/extract.ts` | Step 3: the Text to JSON schema (identifiers with category and whose name), one request per note |
-| `lib/spans.ts` | Step 4: every copy in every document, the guards (year alone, state, plan name, time of day, eponyms), name parts, overlaps, entities |
+| `lib/spans.ts` | Step 4: every copy in every document, the guards (year alone unless it could show an age over 89, state, plan name, time of day, eponyms), name parts, overlaps, entities |
 | `lib/dates.ts` | Date parsing and shifting in the original format (English and Spanish, with or without a time) |
 | `lib/replace.ts` | Step 5: the key, tags, made-up stand-ins and the batch's date shift |
 | `lib/checks.ts` | Step 6: the leak checks |

@@ -12,7 +12,7 @@
  *   - overlapping finds are merged; the reviewer's changes are applied last
  *   - spans of the same person, date or number share an entity, so they get the same replacement
  */
-import { isClinicalPair, isYearOnly, type Hit } from "./patterns";
+import { isClinicalPair, isYearOnly, oldYearHits, type Hit } from "./patterns";
 import { getRules } from "./rules";
 import { parseDate } from "./dates";
 import type { RawIdentifier } from "./extract";
@@ -77,10 +77,11 @@ function isEponymUse(text: string, start: number, end: number, word: string): bo
 const SHORT_DATE_CONTEXT = /^\s*(?:murmur|strength|pain|vision|tab|tablets?|scale|score|mmhg|bp|x\b)/i;
 
 /** Why a Text to JSON entry is not used, or null if it is fine. */
-function rejectReason(item: RawIdentifier): string | null {
+function rejectReason(item: RawIdentifier, over89 = false): string | null {
   const t = item.text.trim();
   if (t.length < 2) return "Too short to be an identifier";
-  if (item.category === "date" && isYearOnly(t)) return "A year on its own may stay under Safe Harbor";
+  // A year on its own may stay, unless the batch has an age of 90 or more and the year could show it.
+  if (item.category === "date" && isYearOnly(t) && !(over89 && oldYearHits(t.replace(/^in\s+/i, "")).length)) return "A year on its own may stay under Safe Harbor";
   if (item.category === "date" && isClinicalPair(t)) return "A clinical number, not a date";
   if (item.category === "name" && !/\p{L}{2}/u.test(cleanName(t))) return "Only a title or initial";
   const { states, payers } = getRules();
@@ -103,7 +104,11 @@ export function buildSpans({ docs, patterns, found, edits }: BuildInput): { span
   const cands: Candidate[] = [];
   const byId = new Map(docs.map((d) => [d.id, d]));
 
+  // An age of 90 or more anywhere in the batch: years that could show it are removed too.
+  const over89 = docs.some((d) => (patterns[d.id] ?? []).some((h) => h.category === "age_over_89") || (found[d.id] ?? []).some((i) => i.category === "age_over_89"));
+
   // 1. Pattern hits.
+  if (over89) for (const d of docs) for (const h of oldYearHits(d.text)) cands.push({ doc: d.id, ...h, source: "pattern" });
   const eponyms = getRules().eponyms.map((e) => e.toLowerCase());
   for (const d of docs)
     for (const h of patterns[d.id] ?? []) {
@@ -117,7 +122,7 @@ export function buildSpans({ docs, patterns, found, edits }: BuildInput): { span
   const items: { doc: string; item: RawIdentifier; text: string }[] = [];
   for (const d of docs) {
     for (const item of found[d.id] ?? []) {
-      const reason = rejectReason(item);
+      const reason = rejectReason(item, over89);
       if (reason) {
         dropped.push({ doc: d.id, text: item.text, category: item.category, reason });
         continue;

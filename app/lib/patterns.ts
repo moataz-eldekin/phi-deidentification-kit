@@ -125,6 +125,20 @@ export function findPatterns(text: string): Hit[] {
   return hits;
 }
 
+/**
+ * Years that could show an age of 90 or more: a year on its own at least 90 years ago ("born in 1932").
+ * Safe Harbor lets a year stay, except a year that shows an age over 89, so when a batch has an
+ * age of 90 or more these years are removed too.
+ */
+export function oldYearHits(text: string, refYear = new Date().getFullYear()): Hit[] {
+  const hits: Hit[] = [];
+  for (const m of text.matchAll(/(?<![\d/.-])(1[89]\d{2}|20\d{2})(?![\d/.-]\d)/g)) {
+    if (Number(m[1]) > refYear - 90) continue;
+    hits.push({ start: m.index!, end: m.index! + m[1].length, text: m[1], category: "date" });
+  }
+  return hits;
+}
+
 /** True if the text is a year on its own ("2016", "in 2016"). Safe Harbor allows years to stay (except for ages over 89). */
 export function isYearOnly(s: string): boolean {
   return /^(?:in\s+)?(?:19|20)\d{2}$/i.test(s.trim());

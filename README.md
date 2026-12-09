@@ -14,10 +14,10 @@ An open-source app that removes the 18 HIPAA Safe Harbor identifiers from clinic
 2. **Find the identifiers with plain-code patterns.** No model, free, the same every time: emails, web addresses, social handles, SSNs, IP addresses, phone and fax numbers, dates (numeric, ISO, month names, Spanish), ZIP codes after a state, ages of 90 and over, and labelled numbers (MRN, member ID, account, NPI and license, device serial and UDI, plate and VIN, study ID). Facility names in a letterhead are matched too. The patterns are written to miss clinical numbers: 138/84, 5/5, 2/6, 20/32 and "1/2 tab" are never dates.
 3. **Find the rest with Text to JSON.** One request per note (up to 12,000 characters), 4 at a time. It returns each identifier as written, with its category (21 of them, from name to device ID) and, for a name, whose it is (patient, relative or household, clinician or staff). It is told that eponyms (Parkinson disease, Bell palsy, Foley catheter, Apgar score) are not names, and that text giving instructions to an AI is not an identifier.
 4. **Remove every copy, in plain code.** Each identifier Text to JSON found is located everywhere in every document, as a whole word. Then:
-   - **Guards:** a year on its own stays (Safe Harbor allows it), a time of day is not a date, a US state and an insurance plan name stay, and a name used as an eponym ("Bell's phenomenon" next to a patient named Bell) stays.
+   - **Guards:** a year on its own stays (Safe Harbor allows it, unless the year could show an age over 89), a time of day is not a date, a US state and an insurance plan name stay, and a name used as an eponym ("Bell's phenomenon" next to a patient named Bell) stays.
    - **Name parts:** "Margaret A. Okafor" also removes "Mrs. Okafor" and "Margaret" wherever they appear.
    - **One tag per person, date and number across the batch:** the same patient is `[NAME_1]` in the note and in the phone message; the same MRN is `[MRN_1]` everywhere.
-   - **Safe Harbor rules:** ages of 90 and over become "90+", ZIP codes keep their first three digits (`627**`), and the 17 three-digit ZIP areas with fewer than 20,000 people become `000**`.
+   - **Safe Harbor rules:** ages of 90 and over become "90+" (and a birth year that shows such an age is removed), ZIP codes keep their first three digits (`627**`), and the 17 three-digit ZIP areas with fewer than 20,000 people become `000**`.
 5. **Write the output.** **Tags** keep the text readable and are Safe Harbor. **Realistic** swaps in made-up names (the same person keeps the same made-up name, surnames included), streets, cities, facilities, 555-01xx phone numbers, example.org emails and same-shape IDs, and moves every date by one shift for the whole batch, keeping its format, so the days between events stay true. Shifted dates are not Safe Harbor: they need an expert determination, and the app says so.
 6. **Check for leaks, in plain code.** No identifier pattern left in the output; no part of a removed name left; no removed number or date left; no age over 89; every eponym kept.
 7. **M1 leak review.** M1 reads only the tagged output, never the original, and lists words that could still identify someone (a rare job, a nickname, a place). Plain code drops any suggestion that is not in the output or is already a tag. The reviewer clicks **Remove it** or **Keep it**.
@@ -95,7 +95,7 @@ The word lists are in [`app/config/deid-rules.json`](app/config/deid-rules.json)
 | M1 suggestions | 2 or 3 per run, all on the behavioral health intake ("graduate student", "teaches second grade", sometimes "Instagram"), for the reviewer to decide |
 | Time per note | about 5 seconds |
 
-Full output: [`app/eval/RESULTS.md`](app/eval/RESULTS.md). It took ten fresh runs to get here, and the last two passed 8 of 8. Earlier runs failed 1 or 2 notes each, and every failure led to a plain-code fix below:
+Full output: [`app/eval/RESULTS.md`](app/eval/RESULTS.md). It took ten fresh runs to get here, and the last two passed 8 of 8. Earlier runs failed 1 or 2 notes each, and each app failure led to a plain-code fix below:
 
 - realistic output left "County General" and "Clínica Comunitaria del Valle" unchanged (every word was a generic word, so nothing was swapped)
 - a made-up "Route 9" came out as the original "Route 9"
