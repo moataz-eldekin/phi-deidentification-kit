@@ -2,7 +2,7 @@
 
 An open-source app that removes the 18 HIPAA Safe Harbor identifiers from clinical text (notes, letters, reports, transcripts) before it goes to research, analytics, model training or a vendor, built on the [Sully API](https://sully.ai/api). Plain-code patterns find the identifiers that have a fixed shape. [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) finds the rest: names, places, facilities, employers, and numbers or dates spoken in a transcript. Plain code removes every copy in every document of the batch, keeps the same person under the same tag, and checks the output for leaks. [Sully M1](https://docs.sully.ai/sully-m1.md) then reads only the de-identified text and lists anything that could still point to someone. A reviewer accepts or rejects each point and approves the batch before it is released.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/phi-deidentification) (capped at 60 live calls a day; after that the sample notes replay a recorded run).
+**Try it:** [live demo](https://sullybuild.vercel.app/phi-deidentification) (capped at 60 live calls a day; after that the sample notes replay a recorded run), [video walkthrough](https://youtu.be/3Sko_Eg7BEY).
 
 <p>
   <img src="docs/screenshots/review.png" alt="The review screen: 25 identifiers removed, 7 of 7 leak checks pass, and the original note next to the de-identified note with each identifier highlighted and its tag" width="820">
