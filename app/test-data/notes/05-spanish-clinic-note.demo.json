@@ -1,0 +1,106 @@
+{
+  "chunks": {
+    "234a429b74ac2c9b": {
+      "identifiers": [
+        {
+          "text": "Clínica Comunitaria del Valle",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "Calle Morelos 415",
+          "category": "street_address",
+          "person": null
+        },
+        {
+          "text": "San Ysidro",
+          "category": "city_or_place",
+          "person": null
+        },
+        {
+          "text": "CA",
+          "category": "city_or_place",
+          "person": null
+        },
+        {
+          "text": "92173",
+          "category": "zip",
+          "person": null
+        },
+        {
+          "text": "José Luis Hernández Ruiz",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "22 de febrero de 1967",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "CCV-30982",
+          "category": "medical_record_number",
+          "person": "patient"
+        },
+        {
+          "text": "5 de noviembre de 2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Carmen Villaseñor",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Hernández",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "María Elena",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Transportes Baja Norte",
+          "category": "employer_or_school",
+          "person": "patient"
+        },
+        {
+          "text": "Daniela Hernández",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Hospital Bahía Sur",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "3/11/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Felipe Arriaga",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "+1 619 555 0193",
+          "category": "phone",
+          "person": "patient"
+        },
+        {
+          "text": "91827364A",
+          "category": "health_plan_id",
+          "person": "patient"
+        }
+      ]
+    }
+  },
+  "review": {
+    "items": []
+  }
+}

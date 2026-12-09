@@ -1,0 +1,156 @@
+{
+  "chunks": {
+    "cb497a754c02ad72": {
+      "identifiers": [
+        {
+          "text": "St. Brendan's Medical Center",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "Eleanor Whitaker-Hayes",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "00731945",
+          "category": "medical_record_number",
+          "person": null
+        },
+        {
+          "text": "A88201457",
+          "category": "account_number",
+          "person": null
+        },
+        {
+          "text": "1932-08-21",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "94",
+          "category": "age_over_89",
+          "person": "patient"
+        },
+        {
+          "text": "11/27/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "12/03/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Rebecca Thornton",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Harold Feinstein",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Whitaker-Hayes",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "88 Birchwood Terrace, Apt 4C",
+          "category": "street_address",
+          "person": "patient"
+        },
+        {
+          "text": "Bloomfield",
+          "category": "city_or_place",
+          "person": "patient"
+        },
+        {
+          "text": "CT",
+          "category": "city_or_place",
+          "person": "patient"
+        },
+        {
+          "text": "06002",
+          "category": "zip",
+          "person": "patient"
+        },
+        {
+          "text": "Gregory Hayes",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "11/28/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Samuel Okonkwo",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "11/29",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "12/1",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "11/30/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "12/4/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Maple Grove Rehabilitation",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "West Hartford",
+          "category": "city_or_place",
+          "person": "patient"
+        },
+        {
+          "text": "Linda Park",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "860-555-0162",
+          "category": "phone",
+          "person": null
+        },
+        {
+          "text": "Okonkwo",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Gregory",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Rebecca Thornton",
+          "category": "name",
+          "person": "clinician_or_staff"
+        }
+      ]
+    }
+  },
+  "review": {
+    "items": []
+  }
+}

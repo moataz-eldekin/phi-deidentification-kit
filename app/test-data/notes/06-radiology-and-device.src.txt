@@ -1,0 +1,24 @@
+RADIOLOGY REPORT
+{{FACILITY:Pinecrest Imaging Associates}}
+Patient: {{NAME:Theodore Kim}}   DOB: {{DATE:Jan 6, 1979}}   MRN: {{MRN:PIA-5521984}}
+Accession: {{ACCOUNT:RAD2026-1145-0087}}   Exam date: {{DATE:12/01/2026}} 08:15
+Ordering: {{NAME:Angela Brooks}}, NP   Reading radiologist: {{NAME:Victor Desai}}, MD
+Health plan: Aetna HMO, subscriber {{HEALTH_PLAN:W229104883}}, group {{HEALTH_PLAN:66120}}
+
+EXAM: CT chest with contrast.
+
+CLINICAL HISTORY: 47-year-old man with a dual-chamber pacemaker (implanted {{DATE:March 2024}}) and new cough. Prior [[KEEP:Hodgkin]] lymphoma treated with ABVD and mediastinal radiation in 2009.
+
+DEVICE: Pacemaker generator, serial {{DEVICE:PJN448721S}}, UDI {{DEVICE:(01)00643169007222(17)270930(21)PJN448721S}}. Leads intact.
+
+COMPARISON: CT chest {{DATE:06/14/2025}}, images received from {{FACILITY:Lakeshore Regional}} over the image exchange at {{IP:10.42.118.27}}.
+
+FINDINGS: 1.4 cm right upper lobe nodule, new since the prior exam. Mild post-radiation fibrosis, unchanged. No pleural effusion. Heart size normal. Thyroid: 2.1 cm left nodule; history of [[KEEP:Graves]] disease treated with radioactive iodine.
+
+IMPRESSION:
+1. New 1.4 cm right upper lobe nodule. Given prior radiation and smoking history, PET-CT is recommended. [[KEEP:Lung-RADS]] 4A.
+2. Stable post-radiation changes.
+
+Critical result called to {{NAME:Angela Brooks}}, NP at {{PHONE:425-555-0117 ext. 204}} on {{DATE:12/01/2026}} at 09:02.
+Patient image link: {{URL:pacs.pinecrest.example.com/viewer?study=1145-0087}}
+Vehicle on file for parking validation: plate {{VEHICLE:7KXR219}} (WA).

@@ -1,0 +1,26 @@
+EMERGENCY DEPARTMENT VISIT, AMBIENT TRANSCRIPT
+{{FACILITY:Mercy West Hospital}} Emergency Department, {{DATE:December 2, 2026}}, 11:40 PM
+
+Clinician: Hi, I'm Dr. {{NAME:Alvarez}}, one of the emergency doctors. Can you tell me your full name and date of birth?
+Patient: {{NAME:Jamal Rashid Bennett}}. Birthday is {{DATE:July ninth, nineteen ninety-one}}.
+Clinician: Thanks, Mr. {{NAME:Bennett}}. And who's with you tonight?
+Patient: That's my wife, {{NAME:Tanya}}. And my brother {{NAME:Marcus}} drove us.
+Clinician: Okay. What brought you in?
+Patient: I was at work, at the {{EMPLOYER:Hillcrest Distribution}} warehouse on {{ADDRESS:Route 9}}, lifting boxes, and around eight my chest started hurting. Kind of a pressure.
+Clinician: Does it go anywhere? Your arm, your jaw?
+Patient: Left arm a little. It's like a [[KEEP:6/10]] now, it was a [[KEEP:9/10]] at first.
+Clinician: Any shortness of breath, sweating?
+Patient: Sweating, yeah. My dad had a heart attack at fifty-two.
+Clinician: Do you smoke?
+Patient: Half a pack a day. Since I was like sixteen.
+Clinician: Any medicines?
+Patient: Just ibuprofen sometimes. Oh, and I'm on that study drug, the one from {{FACILITY:Northgate Clinical Research}}, my study ID is {{OTHER_ID:NCR-2291-0457}}.
+Clinician: Okay. We did an ECG when you came in. It shows some changes I want to watch, and the first troponin is 0.03, so just above normal. We'll repeat it in three hours. Blood pressure was [[KEEP:162/98]].
+Wife: Can you call me if anything changes? My cell is {{PHONE:five five five, three one two, eight eight four zero}}.
+Clinician: We'll put it in your chart. Do you have a regular doctor?
+Patient: Dr. {{NAME:Nguyen}} at {{FACILITY:Eastside Health Partners}}.
+Clinician: Great. Plan is aspirin now, nitroglycerin for the pain, repeat troponin, and cardiology will see you. If the next troponin goes up, you'll likely go to the cath lab tonight.
+Patient: Okay. Can you write a note for work? My supervisor is {{NAME:Kevin Lindqvist}}.
+Clinician: Sure. And the [[KEEP:TIMI]] score is 3, so we'll keep you overnight either way.
+
+Scribe note: Visit {{ACCOUNT:ED-26-0981734}}. Disposition pending troponin.

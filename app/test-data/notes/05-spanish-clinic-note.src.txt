@@ -1,0 +1,16 @@
+NOTA DE CONSULTA, MEDICINA INTERNA
+{{FACILITY:Clínica Comunitaria del Valle}}, {{ADDRESS:Calle Morelos 415}}, {{LOCATION:San Ysidro}}, CA {{ZIP:92173}}
+Paciente: {{NAME:José Luis Hernández Ruiz}}   Fecha de nacimiento: {{DATE:22 de febrero de 1967}}
+Expediente: {{MRN:CCV-30982}}   Fecha de la consulta: {{DATE:5 de noviembre de 2026}}
+Médica: Dra. {{NAME:Carmen Villaseñor}}
+
+MOTIVO DE CONSULTA: Dolor abdominal y diarrea de 3 semanas.
+
+HISTORIA: El Sr. {{NAME:Hernández}} es un hombre de 59 años con enfermedad de [[KEEP:Crohn]] diagnosticada en 2011. Refiere 5 a 6 evacuaciones al día, sin sangre. Bajó 3 kg. Vive con su esposa {{NAME:María Elena}} y trabaja como chofer para {{EMPLOYER:Transportes Baja Norte}}. Su hija {{NAME:Daniela Hernández}} es enfermera en {{FACILITY:Hospital Bahía Sur}} y nos ayudó a traducir.
+
+EXAMEN: TA [[KEEP:124/78]], FC 88, temperatura 37.4 °C. Abdomen blando, dolor leve en fosa ilíaca derecha.
+
+LABORATORIO ({{DATE:3/11/2026}}): PCR 18 mg/L, hemoglobina 12.1, calprotectina fecal 640.
+
+PLAN: Prednisona 40 mg diarios con reducción de 5 mg por semana. Colonoscopia con el Dr. {{NAME:Felipe Arriaga}}. Volver en 4 semanas.
+Teléfono del paciente: {{PHONE:+1 619 555 0193}}. Seguro Medi-Cal, número {{HEALTH_PLAN:91827364A}}.

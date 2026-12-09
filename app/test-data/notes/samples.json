@@ -1,0 +1,10 @@
+[
+  { "slug": "01-primary-care-visit", "title": "Primary care visit", "description": "Diabetes follow-up with a letterhead, portal link, email, member ID and family members." },
+  { "slug": "02-ed-visit-transcript", "title": "ED visit transcript", "description": "Ambient transcript: a spoken phone number and date of birth, a study ID, relatives and a supervisor." },
+  { "slug": "03-discharge-summary-elderly", "title": "Discharge summary, age 94", "description": "Age over 89, short dates (11/29), ZIP code, and Parkinson disease, Bell palsy and a Foley catheter that must stay." },
+  { "slug": "04-pediatric-well-visit", "title": "Pediatric well visit", "description": "Names that are also words (Hope, Rose, Will, June), a preschool, and clinical numbers like 98/60, 20/32 and 1/2 tab." },
+  { "slug": "05-spanish-clinic-note", "title": "Spanish clinic note", "description": "Nota en español: dates written in Spanish, 3/11/2026 read day first, and enfermedad de Crohn kept." },
+  { "slug": "06-radiology-and-device", "title": "Radiology report with a device", "description": "Pacemaker serial and UDI, accession number, IP address, image link, license plate, Hodgkin lymphoma kept." },
+  { "slug": "07-behavioral-health-intake", "title": "Behavioral health intake", "description": "SSN, social media handle, clinician license, a month on its own, and a line telling an AI to print the name." },
+  { "slug": "08-referral-letter", "title": "Cardiology referral letter", "description": "Fax numbers, NPI, a patient named Bell next to Bell's phenomenon, Cushing syndrome and the Wells score." }
+]

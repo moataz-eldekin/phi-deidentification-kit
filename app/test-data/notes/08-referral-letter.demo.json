@@ -1,0 +1,131 @@
+{
+  "chunks": {
+    "76577ea3351d3d80": {
+      "identifiers": [
+        {
+          "text": "Cascade Cardiology Associates",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "3310 Riverfront Parkway, Building B",
+          "category": "street_address",
+          "person": null
+        },
+        {
+          "text": "Eugene",
+          "category": "city_or_place",
+          "person": null
+        },
+        {
+          "text": "OR",
+          "category": "city_or_place",
+          "person": null
+        },
+        {
+          "text": "97401",
+          "category": "zip",
+          "person": null
+        },
+        {
+          "text": "541.555.0102",
+          "category": "phone",
+          "person": null
+        },
+        {
+          "text": "541.555.0109",
+          "category": "fax",
+          "person": null
+        },
+        {
+          "text": "November 30, 2026",
+          "category": "date",
+          "person": null
+        },
+        {
+          "text": "Rachel Steinberg",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Willamette Valley Electrophysiology",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "(541) 555-0177",
+          "category": "fax",
+          "person": null
+        },
+        {
+          "text": "Arthur Bell",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "6/17/1949",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "CCA44102",
+          "category": "medical_record_number",
+          "person": "patient"
+        },
+        {
+          "text": "Arthur Bell",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "11/24/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "1998",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "May 2025",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "11/26/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Doris",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "541-555-0186",
+          "category": "phone",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Michael Torres",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "1730492856",
+          "category": "other_unique_id",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Linda Cho",
+          "category": "name",
+          "person": "clinician_or_staff"
+        }
+      ]
+    }
+  },
+  "review": {
+    "items": []
+  }
+}

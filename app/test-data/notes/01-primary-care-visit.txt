@@ -1,0 +1,29 @@
+PRIMARY CARE OFFICE VISIT
+Lakeview Family Medicine, 1420 Orchard Lane, Suite 200, Springfield, IL 62704
+Phone (217) 555-0143  Fax (217) 555-0199
+
+Patient: Margaret A. Okafor    DOB: 03/14/1958    MRN: LFM-0048213
+Date of service: 11/18/2026
+Provider: Daniel Whitfield, MD
+Insurance: BlueCross PPO, member ID XQB448210937
+
+CHIEF COMPLAINT: Follow-up of type 2 diabetes and hypertension.
+
+HPI: Mrs. Okafor is a 68-year-old woman seen for routine follow-up. She reports good adherence to metformin 1000 mg PO BID and lisinopril 20 mg daily. Home glucose readings 110-160. She denies chest pain or dyspnea. She walks 30 minutes most days with her husband Peter. Her daughter Chioma Okafor lives with her and helps with medications. She works part time at Riverside Public Library.
+
+ROS: Negative except mild numbness in both feet.
+
+EXAM: BP 138/84, HR 76, Wt 182 lb, BMI 31.2. Monofilament reduced at both great toes. Strength 5/5 in all extremities. 2/6 systolic murmur at the left sternal border, unchanged.
+
+LABS (11/10/2026): A1c 7.4% (was 7.9% on 05/02/2026). Creatinine 1.0, eGFR 68. LDL 92.
+
+ASSESSMENT AND PLAN:
+1. Type 2 diabetes, improving. Continue metformin. Start empagliflozin 10 mg daily. Recheck A1c in 3 months.
+2. Hypertension, above goal. Increase lisinopril to 40 mg daily.
+3. Diabetic peripheral neuropathy. Podiatry referral to Dr. Susan Kowalski at Springfield Foot and Ankle Center.
+4. Health maintenance: due for colonoscopy; last one in 2016.
+
+Patient portal: https://portal.lakeviewfm.example.org/patients/48213
+Patient email on file: m.okafor58@example.com, cell 217-555-0177.
+
+Electronically signed by Daniel Whitfield, MD on 11/18/2026 at 4:12 PM.

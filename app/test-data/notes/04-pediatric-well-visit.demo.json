@@ -1,0 +1,96 @@
+{
+  "chunks": {
+    "77a8f8b1418de85f": {
+      "identifiers": [
+        {
+          "text": "Lily Grace Moreno",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "04/30/2022",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "SHP-77310",
+          "category": "medical_record_number",
+          "person": "patient"
+        },
+        {
+          "text": "10/14/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Priya Raman",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Hope Moreno",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Rose",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Little Acorns Preschool",
+          "category": "employer_or_school",
+          "person": "patient"
+        },
+        {
+          "text": "Will",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "County General",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "June Abernathy",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "(503) 555-0128",
+          "category": "phone",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "hope.moreno@example.net",
+          "category": "email",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "2207 SE Division Street",
+          "category": "street_address",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Portland",
+          "category": "city_or_place",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "97202",
+          "category": "zip",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Sunny Hills Pediatrics",
+          "category": "facility",
+          "person": null
+        }
+      ]
+    }
+  },
+  "review": {
+    "items": []
+  }
+}

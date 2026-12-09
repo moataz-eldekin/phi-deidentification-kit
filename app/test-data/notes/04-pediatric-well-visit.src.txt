@@ -1,0 +1,21 @@
+WELL CHILD VISIT, 4 YEARS
+{{FACILITY:Sunny Hills Pediatrics}}
+Child: {{NAME:Lily Grace Moreno}}   DOB {{DATE:04/30/2022}}   MRN {{MRN:SHP-77310}}
+Seen {{DATE:10/14/2026}} by {{NAME:Priya Raman}}, MD
+Accompanied by mother {{NAME:Hope Moreno}} and sister {{NAME:Rose}} (age 7).
+
+INTERVAL HISTORY: {{NAME:Lily}} started pre-K at {{EMPLOYER:Little Acorns Preschool}} this fall. Mom reports she sleeps 11 hours, eats a varied diet, and has had two ear infections since her last visit. No ER visits. Dad {{NAME:Will}} works nights.
+
+BIRTH HISTORY: Term vaginal delivery at {{FACILITY:County General}}, [[KEEP:Apgar]] 8 and 9, birth weight 7 lb 2 oz.
+
+DEVELOPMENT: Speaks in full sentences, hops on one foot, draws a person with 3 parts. ASQ passed all domains.
+
+EXAM: Wt 16.8 kg (55th percentile), Ht 104 cm (60th percentile), BP [[KEEP:98/60]]. Vision [[KEEP:20/32]] both eyes. Hearing passed. TMs clear. Heart regular, no murmur. Strength [[KEEP:5/5]].
+
+IMMUNIZATIONS: DTaP #5, IPV #4, MMR #2, varicella #2 given today. Lot numbers in the immunization record.
+
+ANTICIPATORY GUIDANCE: car seat, water safety, screen time under 1 hour.
+For fever give acetaminophen [[KEEP:1/2]] tab chewable (160 mg) every 6 hours as needed.
+
+PLAN: Return at 5 years. Dental visit due; mom will call Dr. {{NAME:June Abernathy}}'s office.
+Mother's contact: {{PHONE:(503) 555-0128}}, {{EMAIL:hope.moreno@example.net}}. Home: {{ADDRESS:2207 SE Division Street}}, {{LOCATION:Portland}}, OR {{ZIP:97202}}.

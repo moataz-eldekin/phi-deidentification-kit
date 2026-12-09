@@ -1,0 +1,22 @@
+DISCHARGE SUMMARY
+St. Brendan's Medical Center
+Patient: Eleanor Whitaker-Hayes   MRN 00731945   Account A88201457
+DOB: 1932-08-21   Age: 94
+Admitted: 11/27/2026   Discharged: 12/03/2026
+Attending: Rebecca Thornton, DO   Primary care: Harold Feinstein, MD
+
+REASON FOR ADMISSION: Fall at home with right hip pain. Ms. Whitaker-Hayes is a 94-year-old woman with Parkinson disease, atrial fibrillation on apixaban, and chronic kidney disease stage 3b. She lives alone at 88 Birchwood Terrace, Apt 4C, Bloomfield, CT 06002; her son Gregory Hayes visits daily.
+
+HOSPITAL COURSE:
+1. Right femoral neck fracture. Hemiarthroplasty on 11/28/2026 by Dr. Samuel Okonkwo. A Foley catheter was placed and removed on post-operative day 2. Physical therapy: walking 40 feet with a walker.
+2. Delirium on 11/29, likely post-operative. Glasgow score 14 at worst, back to baseline by 12/1. Parkinson medicines (carbidopa-levodopa 25/100 three times daily) were kept on time.
+3. Atrial fibrillation: apixaban held 24 hours around surgery, restarted at 2.5 mg twice daily (dose for age over 80 and weight 52 kg).
+4. New left facial droop on 11/30/2026, evaluated by neurology: Bell palsy, not stroke; MRI brain without acute infarct. Prednisone 40 mg daily for 5 days and eye care.
+5. Hemoglobin fell from 11.2 to 8.9; no transfusion.
+
+DISCHARGE MEDICATIONS: carbidopa-levodopa 25/100 TID, apixaban 2.5 mg BID, prednisone 40 mg daily through 12/4/2026, acetaminophen 650 mg q6h PRN, artificial tears.
+
+DISPOSITION: Maple Grove Rehabilitation, West Hartford. Report called to nurse Linda Park at 860-555-0162.
+FOLLOW-UP: Orthopedics with Dr. Okonkwo in 2 weeks; neurology in 4 weeks.
+Code status: DNR/DNI, discussed with patient and son Gregory on 11/27/2026.
+Electronically signed: Rebecca Thornton, DO, 12/03/2026.

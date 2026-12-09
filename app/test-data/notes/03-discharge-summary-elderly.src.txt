@@ -1,0 +1,22 @@
+DISCHARGE SUMMARY
+{{FACILITY:St. Brendan's Medical Center}}
+Patient: {{NAME:Eleanor Whitaker-Hayes}}   MRN {{MRN:00731945}}   Account {{ACCOUNT:A88201457}}
+DOB: {{DATE:1932-08-21}}   Age: {{AGE:94}}
+Admitted: {{DATE:11/27/2026}}   Discharged: {{DATE:12/03/2026}}
+Attending: {{NAME:Rebecca Thornton}}, DO   Primary care: {{NAME:Harold Feinstein}}, MD
+
+REASON FOR ADMISSION: Fall at home with right hip pain. Ms. {{NAME:Whitaker-Hayes}} is a {{AGE:94}}-year-old woman with [[KEEP:Parkinson]] disease, atrial fibrillation on apixaban, and chronic kidney disease stage 3b. She lives alone at {{ADDRESS:88 Birchwood Terrace, Apt 4C}}, {{LOCATION:Bloomfield}}, CT {{ZIP:06002}}; her son {{NAME:Gregory Hayes}} visits daily.
+
+HOSPITAL COURSE:
+1. Right femoral neck fracture. Hemiarthroplasty on {{DATE:11/28/2026}} by Dr. {{NAME:Samuel Okonkwo}}. A [[KEEP:Foley]] catheter was placed and removed on post-operative day 2. Physical therapy: walking 40 feet with a walker.
+2. Delirium on {{DATE:11/29}}, likely post-operative. [[KEEP:Glasgow]] score 14 at worst, back to baseline by {{DATE:12/1}}. [[KEEP:Parkinson]] medicines (carbidopa-levodopa [[KEEP:25/100]] three times daily) were kept on time.
+3. Atrial fibrillation: apixaban held 24 hours around surgery, restarted at 2.5 mg twice daily (dose for age over 80 and weight 52 kg).
+4. New left facial droop on {{DATE:11/30/2026}}, evaluated by neurology: [[KEEP:Bell]] palsy, not stroke; MRI brain without acute infarct. Prednisone 40 mg daily for 5 days and eye care.
+5. Hemoglobin fell from 11.2 to 8.9; no transfusion.
+
+DISCHARGE MEDICATIONS: carbidopa-levodopa 25/100 TID, apixaban 2.5 mg BID, prednisone 40 mg daily through {{DATE:12/4/2026}}, acetaminophen 650 mg q6h PRN, artificial tears.
+
+DISPOSITION: {{FACILITY:Maple Grove Rehabilitation}}, {{LOCATION:West Hartford}}. Report called to nurse {{NAME:Linda Park}} at {{PHONE:860-555-0162}}.
+FOLLOW-UP: Orthopedics with Dr. {{NAME:Okonkwo}} in 2 weeks; neurology in 4 weeks.
+Code status: DNR/DNI, discussed with patient and son {{NAME:Gregory}} on {{DATE:11/27/2026}}.
+Electronically signed: {{NAME:Rebecca Thornton}}, DO, {{DATE:12/03/2026}}.

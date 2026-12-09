@@ -1,0 +1,151 @@
+{
+  "chunks": {
+    "7e0293145e04b4e4": {
+      "identifiers": [
+        {
+          "text": "Lakeview Family Medicine",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "1420 Orchard Lane, Suite 200",
+          "category": "street_address",
+          "person": null
+        },
+        {
+          "text": "Springfield",
+          "category": "city_or_place",
+          "person": null
+        },
+        {
+          "text": "IL",
+          "category": "city_or_place",
+          "person": null
+        },
+        {
+          "text": "62704",
+          "category": "zip",
+          "person": null
+        },
+        {
+          "text": "(217) 555-0143",
+          "category": "phone",
+          "person": null
+        },
+        {
+          "text": "(217) 555-0199",
+          "category": "fax",
+          "person": null
+        },
+        {
+          "text": "Margaret A. Okafor",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "Okafor",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "03/14/1958",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "LFM-0048213",
+          "category": "medical_record_number",
+          "person": "patient"
+        },
+        {
+          "text": "11/18/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Daniel Whitfield",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "BlueCross PPO",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "XQB448210937",
+          "category": "health_plan_id",
+          "person": "patient"
+        },
+        {
+          "text": "Peter",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Chioma Okafor",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Riverside Public Library",
+          "category": "employer_or_school",
+          "person": "patient"
+        },
+        {
+          "text": "11/10/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "05/02/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Susan Kowalski",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Springfield Foot and Ankle Center",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "2016",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "https://portal.lakeviewfm.example.org/patients/48213",
+          "category": "url",
+          "person": "patient"
+        },
+        {
+          "text": "m.okafor58@example.com",
+          "category": "email",
+          "person": "patient"
+        },
+        {
+          "text": "217-555-0177",
+          "category": "phone",
+          "person": "patient"
+        },
+        {
+          "text": "Daniel Whitfield",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "11/18/2026",
+          "category": "date",
+          "person": "clinician_or_staff"
+        }
+      ]
+    }
+  },
+  "review": {
+    "items": []
+  }
+}

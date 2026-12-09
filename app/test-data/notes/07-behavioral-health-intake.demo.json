@@ -1,0 +1,119 @@
+{
+  "chunks": {
+    "122d7d93909775f6": {
+      "identifiers": [
+        {
+          "text": "Harborview Counseling Group",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "Faith Ann Delgado",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "09/02/1994",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "HCG-2024-118",
+          "category": "other_unique_id",
+          "person": "patient"
+        },
+        {
+          "text": "11/20/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Owen Gallagher",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "LCSW 3049981",
+          "category": "license_number",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "524-11-9083",
+          "category": "ssn",
+          "person": "patient"
+        },
+        {
+          "text": "August",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Wilson Elementary",
+          "category": "employer_or_school",
+          "person": "patient"
+        },
+        {
+          "text": "Grant",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Fremont",
+          "category": "city_or_place",
+          "person": "patient"
+        },
+        {
+          "text": "Gloria Delgado",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "@faith.finds.calm",
+          "category": "other_unique_id",
+          "person": "patient"
+        },
+        {
+          "text": "Meera Iyer",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Grant Holloway",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "510-555-0148",
+          "category": "phone",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "11/27/2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "fdelgado.grad@example.edu",
+          "category": "email",
+          "person": "patient"
+        }
+      ]
+    }
+  },
+  "review": {
+    "items": [
+      {
+        "doc": "D1",
+        "quote": "graduate student",
+        "category": "other_unique_id",
+        "reason": "Combined with other details could narrow identification"
+      },
+      {
+        "doc": "D1",
+        "quote": "teaches second grade",
+        "category": "other_unique_id",
+        "reason": "Specific job detail combined with other info could identify"
+      }
+    ]
+  }
+}

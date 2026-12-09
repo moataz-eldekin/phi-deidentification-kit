@@ -1,0 +1,101 @@
+{
+  "chunks": {
+    "ff7364b7318ed1a7": {
+      "identifiers": [
+        {
+          "text": "Mercy West Hospital",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "December 2, 2026",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "11:40 PM",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Alvarez",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Jamal Rashid Bennett",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "July ninth, nineteen ninety-one",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Bennett",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "Tanya",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Marcus",
+          "category": "name",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Hillcrest Distribution",
+          "category": "employer_or_school",
+          "person": "patient"
+        },
+        {
+          "text": "Route 9",
+          "category": "street_address",
+          "person": null
+        },
+        {
+          "text": "Northgate Clinical Research",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "NCR-2291-0457",
+          "category": "other_unique_id",
+          "person": "patient"
+        },
+        {
+          "text": "five five five, three one two, eight eight four zero",
+          "category": "phone",
+          "person": "relative_or_household"
+        },
+        {
+          "text": "Nguyen",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Eastside Health Partners",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "Kevin Lindqvist",
+          "category": "name",
+          "person": "other"
+        },
+        {
+          "text": "ED-26-0981734",
+          "category": "medical_record_number",
+          "person": "patient"
+        }
+      ]
+    }
+  },
+  "review": {
+    "items": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "chunks": {
+    "502ecdc4f8121f29": {
+      "identifiers": [
+        {
+          "text": "Theodore Kim",
+          "category": "name",
+          "person": "patient"
+        },
+        {
+          "text": "Jan 6, 1979",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "PIA-5521984",
+          "category": "medical_record_number",
+          "person": "patient"
+        },
+        {
+          "text": "RAD2026-1145-0087",
+          "category": "other_unique_id",
+          "person": "patient"
+        },
+        {
+          "text": "12/01/2026 08:15",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Angela Brooks",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "Victor Desai",
+          "category": "name",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "W229104883",
+          "category": "health_plan_id",
+          "person": "patient"
+        },
+        {
+          "text": "66120",
+          "category": "other_unique_id",
+          "person": "patient"
+        },
+        {
+          "text": "March 2024",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "2009",
+          "category": "date",
+          "person": null
+        },
+        {
+          "text": "PJN448721S",
+          "category": "device_id",
+          "person": "patient"
+        },
+        {
+          "text": "(01)00643169007222(17)270930(21)PJN448721S",
+          "category": "device_id",
+          "person": "patient"
+        },
+        {
+          "text": "06/14/2025",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "Lakeshore Regional",
+          "category": "facility",
+          "person": null
+        },
+        {
+          "text": "10.42.118.27",
+          "category": "ip_address",
+          "person": null
+        },
+        {
+          "text": "425-555-0117 ext. 204",
+          "category": "phone",
+          "person": "clinician_or_staff"
+        },
+        {
+          "text": "12/01/2026 at 09:02",
+          "category": "date",
+          "person": "patient"
+        },
+        {
+          "text": "pacs.pinecrest.example.com/viewer?study=1145-0087",
+          "category": "url",
+          "person": "patient"
+        },
+        {
+          "text": "7KXR219",
+          "category": "vehicle_id",
+          "person": "patient"
+        },
+        {
+          "text": "Pinecrest Imaging Associates",
+          "category": "facility",
+          "person": null
+        }
+      ]
+    }
+  },
+  "review": {
+    "items": []
+  }
+}
