@@ -71,6 +71,10 @@ export function buildKey(batchId: string, spans: Span[], docs: Doc[]): Key {
   const replacements: Key["replacements"] = {};
   const order = [...spans].filter((s) => !s.kept).sort((a, b) => docs.findIndex((d) => d.id === a.doc) - docs.findIndex((d) => d.id === b.doc) || a.start - b.start);
   const gen = new Surrogates(batchId);
+  // The same made-up names as the output (see nameMap), so the key matches what the reader sees.
+  const surnames = surnameParts(spans, docs);
+  gen.names = nameMap(spans, surnames, batchId);
+  gen.surnames = surnames;
   const spanish = new Map(docs.map((d) => [d.id, isSpanish(d.text)]));
   for (const s of order) {
     if (replacements[s.entity]) continue;
@@ -88,10 +92,54 @@ function zip3(zip: string): string {
   return getRules().restrictedZip3.includes(d) ? "000**" : `${d}**`;
 }
 
-export type RenderContext = { key: Key; mode: Mode; docs: Doc[]; batchId: string; surnames: Set<string> };
+export type RenderContext = { key: Key; mode: Mode; docs: Doc[]; batchId: string; surnames: Set<string>; names: Map<string, string> };
 
 export function renderContext(spans: Span[], key: Key, mode: Mode, docs: Doc[], batchId: string): RenderContext {
-  return { key, mode, docs, batchId, surnames: surnameParts(spans, docs) };
+  const surnames = surnameParts(spans, docs);
+  return { key, mode, docs, batchId, surnames, names: nameMap(spans, surnames, batchId) };
+}
+
+/** The parts of a name ("Margaret A. Okafor" gives Margaret, A, Okafor), each marked first or last name. */
+function nameParts(text: string, surnames: Set<string>): { core: string; kind: "first" | "last" | "initial" }[] {
+  const real = text.split(/\s+/).filter((w) => /\p{L}/u.test(w));
+  const out: { core: string; kind: "first" | "last" | "initial" }[] = [];
+  for (const w of real)
+    for (const part of w.split("-")) {
+      const m = part.match(/^(\p{L}+)(['’]s)?(\.?)$/u);
+      if (!m) continue;
+      const core = m[1];
+      if (core.length === 1) out.push({ core, kind: "initial" });
+      else out.push({ core, kind: (real.length > 1 && w === real[real.length - 1]) || surnames.has(core.toLowerCase()) ? "last" : "first" });
+    }
+  return out;
+}
+
+/**
+ * One made-up name per real name part for the whole batch, with no two real parts sharing a made-up one
+ * (a hash pick from a short list gave the patient, his wife's maiden name and his doctor the same surname).
+ * Parts are assigned in a fixed order from a seeded start, so the same batch always gets the same names.
+ * Once a list is used up, names repeat.
+ */
+function nameMap(spans: Span[], surnames: Set<string>, seed: string): Map<string, string> {
+  const { firstNames, lastNames } = getRules().surrogates;
+  const lists = { first: firstNames, last: lastNames, initial: "ABCDEFGHJKLMNPRSTW".split("") };
+  const keys = new Set<string>();
+  for (const s of spans) if (s.category === "name") for (const p of nameParts(s.text, surnames)) keys.add(`${p.kind}:${p.core.toLowerCase()}`);
+  const map = new Map<string, string>();
+  const used = { first: new Set<string>(), last: new Set<string>(), initial: new Set<string>() };
+  for (const k of [...keys].sort()) {
+    const [kind, word] = k.split(":") as ["first" | "last" | "initial", string];
+    const list = lists[kind];
+    const start = parseInt(createHash("sha256").update(`${seed}:${kind}:${word}`).digest("hex").slice(0, 8), 16) % list.length;
+    let pick = list[start];
+    for (let i = 0; i < list.length; i++) {
+      const c = list[(start + i) % list.length];
+      if (!used[kind].has(c.toLowerCase()) && c.toLowerCase() !== word) { pick = c; break; }
+    }
+    used[kind].add(pick.toLowerCase());
+    map.set(k, pick);
+  }
+  return map;
 }
 
 /** The text that replaces one span. Names and dates are worked out per span (their parts and formats differ). */
@@ -99,7 +147,7 @@ export function replacement(s: Span, ctx: RenderContext): string {
   const r = ctx.key.replacements[s.entity];
   if (!r) return `[${TAG_LABELS[s.category]}]`;
   if (ctx.mode === "tags") return r.tag;
-  if (s.category === "name") return new Surrogates(ctx.batchId).name(s.text, ctx.surnames);
+  if (s.category === "name") return new Surrogates(ctx.batchId).name(s.text, ctx.surnames, ctx.names);
   if (s.category === "date") {
     const spanish = isSpanish(ctx.docs.find((d) => d.id === s.doc)?.text ?? "");
     return shiftDate(s.text, ctx.key.dateShiftDays, spanish) ?? r.tag;
@@ -144,6 +192,8 @@ function surnameParts(spans: Span[], docs: Doc[]): Set<string> {
 }
 
 class Surrogates {
+  names = new Map<string, string>();
+  surnames = new Set<string>();
   private r: () => number;
   private seed: string;
   constructor(seed: string) {
@@ -160,7 +210,7 @@ class Surrogates {
     return word.replace(/[0-9]/g, () => String(Math.floor(r() * 10))).replace(/[A-Z]/g, () => String.fromCharCode(65 + Math.floor(r() * 26))).replace(/[a-z]/g, () => String.fromCharCode(97 + Math.floor(r() * 26)));
   }
 
-  name(text: string, surnames: Set<string>): string {
+  name(text: string, surnames: Set<string>, names: Map<string, string> = new Map()): string {
     const { firstNames, lastNames } = getRules().surrogates;
     const words = text.split(/(\s+)/);
     const real = words.filter((w) => /\p{L}/u.test(w));
@@ -173,10 +223,10 @@ class Surrogates {
             const m = part.match(/^(\p{L}+)(['’]s)?(\.?)$/u);
             if (!m) return part;
             const [, core, poss = "", dot] = m;
-            if (core.length === 1) return `${this.pick("ABCDEFGHJKLMNPRSTW".split(""), core, "initial")}${dot}`;
+            if (core.length === 1) return `${names.get(`initial:${core.toLowerCase()}`) ?? this.pick("ABCDEFGHJKLMNPRSTW".split(""), core, "initial")}${dot}`;
             const isLast = real.length > 1 && w === real[real.length - 1];
             const surname = isLast || surnames.has(core.toLowerCase());
-            const made = this.pick(surname ? lastNames : firstNames, core, surname ? "last" : "first");
+            const made = names.get(`${surname ? "last" : "first"}:${core.toLowerCase()}`) ?? this.pick(surname ? lastNames : firstNames, core, surname ? "last" : "first");
             const cased = core === core.toUpperCase() && core.length > 1 ? made.toUpperCase() : made;
             return `${cased}${poss}${dot}`;
           })
@@ -199,7 +249,7 @@ class Surrogates {
     const seedText = `${t}${salt}`;
     switch (s.category) {
       case "name":
-        return this.name(t, new Set());
+        return this.name(t, this.surnames, this.names);
       case "date":
         return shiftDate(t, shift, spanish) ?? tag;
       case "age_over_89":
